@@ -1,0 +1,28 @@
+{
+  "site": "https://pandasushi.od.ua/",
+  "startDate": "2026-12-19",
+  "endDate": "2026-12-25",
+  "exportedAt": "2026-12-28T13:53:04.516Z",
+  "slices": {
+    "queries": {
+      "rows": 158,
+      "clicks": 7,
+      "impressions": 386
+    },
+    "pages": {
+      "rows": 25,
+      "clicks": 14,
+      "impressions": 748
+    },
+    "query-page": {
+      "rows": 225,
+      "clicks": 7,
+      "impressions": 466
+    },
+    "dates": {
+      "rows": 7,
+      "clicks": 13,
+      "impressions": 604
+    }
+  }
+}
